@@ -179,3 +179,23 @@ The starting layout is fixed, but replacement wires can vary. Compare the first 
 - **Multiple definitions of main** — Compile each phase separately. In Visual Studio, keep only one phase in each project.
 - **Unexpected color codes** — Use a terminal that supports ANSI colors. In Phase 3, you can also set `useColours` to `false` in `main()` and rebuild.
 - **Scores missing after restarting** — Check that you launched Phase 3 from the same working directory and that the program can write to it.
+
+## Gameplay Preview
+
+### Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### Level Selection
+![Level Selection](screenshots/levels.png)
+
+### Gameplay
+![Gameplay](screenshots/gameplay.png)
+
+### Hint System
+![Hint System](screenshots/hint.png)
+
+### Circuit and Cascade
+![Cascade](screenshots/cascade.png)
+
+### High Scores
+![High Scores](screenshots/highscores.png)
