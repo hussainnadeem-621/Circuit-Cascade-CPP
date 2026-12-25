@@ -1,4 +1,9 @@
 # Circuit Cascade
+![C++](https://img.shields.io/badge/Language-C%2B%2B-blue)
+![Standard](https://img.shields.io/badge/Standard-C%2B%2B17-purple)
+![Platform](https://img.shields.io/badge/Platform-Console-orange)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Course](https://img.shields.io/badge/Course-Programming%20Fundamentals-red)
 
 A C++ terminal puzzle game built for the first-semester Programming Fundamentals Lab at FAST-NUCES, Chiniot-Faisalabad Campus.
 
