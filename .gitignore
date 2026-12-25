@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+
+# Build directories
+Debug/
+Release/
+x64/
+x86/
+build/
+
+# Compiled files
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.out
+
+# Game data
+highscores.txt
+
+# Executables
+phase2
+phase3
+
+# Operating system files
+.DS_Store
+Thumbs.db
