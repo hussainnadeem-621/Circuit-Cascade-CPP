@@ -40,14 +40,14 @@ Open a terminal in the directory containing the submitted source files. Both ver
 **Phase 3**
 
 ```bash
-g++ -std=c++17 PH3_26F0595_26F0621_Saroosh_Hussain.cpp -o phase3
+g++ -std=c++17 Phase3.cpp -o phase3
 ./phase3
 ```
 
 **Phase 2**
 
 ```bash
-g++ -std=c++17 PH2_26F0595_26F0621_Saroosh_Hussain.cpp -o phase2
+g++ -std=c++17 Phase2.cpp -o phase2
 ./phase2
 ```
 
@@ -200,7 +200,7 @@ The starting layout is fixed, but replacement wires can vary. Compare the first 
 ![Hint System](screenshots/hint.png)
 
 ### Circuit and Cascade
-![Cascade](screenshots/cascade.png)
+![Cascade](screenshots/circuit.png)
 
 ### High Scores
 ![High Scores](screenshots/highscores.png)
